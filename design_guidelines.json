@@ -1,0 +1,157 @@
+{
+  "identity": {
+    "name": "Kashmir Wanderlust Travels",
+    "persona": "E1: The Anti-AI Designer",
+    "tone": "Majestic, Serene, Authentic, High-End",
+    "theme": "Light (Snow & Day)",
+    "description": "A luxury travel experience connecting Bangalore to the crown of India. Not a booking site, but a portal to paradise."
+  },
+  "typography": {
+    "primary_font": "Manrope",
+    "secondary_font": "Playfair Display",
+    "font_weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "bold": 700,
+      "black": 900
+    },
+    "usage": {
+      "headings": "Playfair Display",
+      "body": "Manrope",
+      "accent": "Playfair Display Italic"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl tracking-tight leading-none",
+      "h2": "text-4xl md:text-6xl tracking-tight",
+      "h3": "text-2xl md:text-3xl font-medium",
+      "p": "text-base md:text-lg leading-relaxed text-slate-600"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": "#0F172A",
+      "secondary": "#F8FAFC",
+      "accent": "#D97706",
+      "neutral": "#64748B",
+      "success": "#15803D",
+      "error": "#BE123C",
+      "warning": "#F59E0B",
+      "info": "#0EA5E9"
+    },
+    "semantic": {
+      "background": "#F8FAFC",
+      "foreground": "#0F172A",
+      "card": "#FFFFFF",
+      "card_foreground": "#0F172A",
+      "primary_btn": "#0F172A",
+      "primary_btn_text": "#FFFFFF",
+      "accent_btn": "#D97706",
+      "accent_btn_text": "#FFFFFF",
+      "muted": "#F1F5F9",
+      "border": "#E2E8F0"
+    },
+    "gradients": {
+      "hero_overlay": "linear-gradient(to bottom, rgba(15, 23, 42, 0.4), rgba(15, 23, 42, 0))",
+      "card_overlay": "linear-gradient(to top, rgba(0,0,0,0.8), transparent)"
+    }
+  },
+  "visual_enhancers": {
+    "radius": {
+      "sm": "rounded-sm",
+      "md": "rounded-md",
+      "lg": "rounded-lg",
+      "xl": "rounded-xl",
+      "full": "rounded-full"
+    },
+    "shadows": {
+      "soft": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+      "hard": "shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]",
+      "glass": "shadow-[0_8px_32px_0_rgba(31,38,135,0.07)]"
+    },
+    "textures": {
+      "noise": "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E\")"
+    }
+  },
+  "layout_strategies": {
+    "container": "max-w-7xl mx-auto px-6 md:px-12",
+    "section_spacing": "py-20 md:py-32",
+    "grid_system": {
+      "bento_hero": "grid grid-cols-1 md:grid-cols-12 gap-4 h-[90vh]",
+      "package_list": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8",
+      "features": "grid grid-cols-1 md:grid-cols-3 gap-12"
+    }
+  },
+  "components": {
+    "navbar": {
+      "style": "glassmorphism",
+      "classes": "fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-white/70 border-b border-white/20 h-20 flex items-center justify-between px-6 md:px-12 transition-all duration-300",
+      "logo": "font-serif font-black text-2xl tracking-tighter"
+    },
+    "buttons": {
+      "primary": "bg-slate-900 text-white px-8 py-4 rounded-full font-medium hover:scale-105 transition-transform duration-200 shadow-xl hover:shadow-2xl flex items-center gap-2",
+      "secondary": "bg-white text-slate-900 border border-slate-200 px-8 py-4 rounded-full font-medium hover:bg-slate-50 transition-colors duration-200",
+      "accent": "bg-amber-600 text-white px-6 py-3 rounded-lg font-bold uppercase tracking-wide text-sm hover:bg-amber-700 transition-colors shadow-lg shadow-amber-600/20"
+    },
+    "cards": {
+      "package": "group relative overflow-hidden rounded-2xl h-[500px] transition-all duration-500 hover:shadow-2xl bg-white border border-slate-100",
+      "pricing": "p-8 rounded-3xl bg-white border border-slate-100 shadow-soft hover:-translate-y-2 transition-transform duration-300 relative overflow-hidden"
+    },
+    "badges": {
+      "discount": "absolute top-4 right-4 bg-red-600 text-white text-xs font-bold px-3 py-1.5 rounded-full z-10 shadow-lg",
+      "tag": "inline-block bg-slate-100 text-slate-600 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-2"
+    }
+  },
+  "image_urls": {
+    "hero_carousel": [
+      "https://images.unsplash.com/photo-1719423536683-a62b9c1dad36?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwzfHxLYXNobWlyJTIwc25vdyUyMG1vdW50YWlucyUyMEd1bG1hcmclMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzcxNzkwNTgzfDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1691147766983-a94cd905d624?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwzfHxEYWwlMjBMYWtlJTIwU2hpa2FyYSUyMEthc2htaXIlMjBzdW5zZXR8ZW58MHx8fHwxNzcxNzkwNTg0fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1643449416258-5c8e7ec598b1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwyfHxMaWRkZXIlMjBSaXZlciUyMEthc2htaXIlMjB2YWxsZXl8ZW58MHx8fHwxNzcxNzkwNjA3fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1719599728307-13f1dfcfe9fd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwzfHxTb25tYXJnJTIwVGhhaml3YXMlMjBHbGFjaWVyJTIwS2FzaG1pcnxlbnwwfHx8fDE3NzE3OTA1OTh8MA&ixlib=rb-4.1.0&q=85"
+    ],
+    "packages": {
+      "jammu_srinagar": [
+        "https://images.unsplash.com/photo-1662887815741-13c6f5d45450?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwyfHxEYWwlMjBMYWtlJTIwU2hpa2FyYSUyMEthc2htaXIlMjBzdW5zZXR8ZW58MHx8fHwxNzcxNzkwNTg0fDA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1691147766983-a94cd905d624?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwzfHxEYWwlMjBMYWtlJTIwU2hpa2FyYSUyMEthc2htaXIlMjBzdW5zZXR8ZW58MHx8fHwxNzcxNzkwNTg0fDA&ixlib=rb-4.1.0&q=85"
+      ],
+      "srinagar_gulmarg": [
+        "https://images.unsplash.com/photo-1771098524431-145dd28755bc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwxfHxLYXNobWlyJTIwc25vdyUyMG1vdW50YWlucyUyMEd1bG1hcmclMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzcxNzkwNTgzfDA&ixlib=rb-4.1.0&q=85",
+        "https://images.pexels.com/photos/7151050/pexels-photo-7151050.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      ],
+      "grand_kashmir": [
+        "https://images.unsplash.com/photo-1704796531503-2ebd32bbaa8c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwyfHxTb25tYXJnJTIwVGhhaml3YXMlMjBHbGFjaWVyJTIwS2FzaG1pcnxlbnwwfHx8fDE3NzE3OTA1OTh8MA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1719599728307-13f1dfcfe9fd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwzfHxTb25tYXJnJTIwVGhhaml3YXMlMjBHbGFjaWVyJTIwS2FzaG1pcnxlbnwwfHx8fDE3NzE3OTA1OTh8MA&ixlib=rb-4.1.0&q=85"
+      ],
+      "pahalgam": [
+        "https://images.unsplash.com/photo-1643449416258-5c8e7ec598b1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwyfHxMaWRkZXIlMjBSaXZlciUyMEthc2htaXIlMjB2YWxsZXl8ZW58MHx8fHwxNzcxNzkwNjA3fDA&ixlib=rb-4.1.0&q=85",
+        "https://images.pexels.com/photos/35030068/pexels-photo-35030068.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      ]
+    },
+    "culture": [
+      "https://images.unsplash.com/photo-1707886114166-e4030473a8fb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHw0fHxLYXNobWlyaSUyMHdhendhbiUyMGZvb2QlMjBjdWlzaW5lfGVufDB8fHx8MTc3MTc5MDYwMXww&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1713199193898-bce2963c1740?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwyfHxLYXNobWlyJTIwdHVsaXAlMjBnYXJkZW4lMjBzcHJpbmclMjBmbG93ZXJzfGVufDB8fHx8MTc3MTc5MDYwMHww&ixlib=rb-4.1.0&q=85"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "1. SYSTEM SETUP: Install 'lucide-react' for icons. Use 'Manrope' and 'Playfair Display' from Google Fonts.",
+    "2. NAVBAR: Implement a transparent-to-glass sticky navbar. It must have a blur effect (backdrop-blur-md). Logo should be 'Playfair Display' font.",
+    "3. HERO SECTION: Create a full-screen hero slider (or single impact image if slider is complex) with the provided hero_carousel images. Text must be over the image with a subtle dark gradient overlay for readability.",
+    "4. PACKAGES GRID: Use the 'package_list' grid layout. Each card should have the image on top (h-64 object-cover) and details below. Add a 'Save X%' badge absolutely positioned.",
+    "5. DETAILS PAGE: Each package needs a dedicated route. Use a split layout: Left side sticky gallery (grid of images), Right side scrollable content (Itinerary, Costing, Form).",
+    "6. BOOKING MODAL: Use Shadcn Dialog. Trigger it from 'Book Now' buttons. Simple form: Name, Email, Phone, Dates.",
+    "7. FOOTER: Massive footer with 'Kashmir Wanderlust' in large serif font at the bottom (20vw size) as a watermark.",
+    "8. MICRO-INTERACTIONS: Add hover effects on all cards (scale up 1.02). Buttons should have a 'ring' effect on focus.",
+    "9. UNIVERSAL RULE: No purple. No standard Bootstrap-style columns. Use whitespace generously (py-20 for sections).",
+    "10. TESTING: Add data-testid to all buttons, inputs, and links."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Don't make generic centered layouts.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures, noise overlays, custom cursors.",
+    "NEVER use AI assistant Emojis.",
+    "All interactive elements MUST include data-testid attribute."
+  ]
+}
